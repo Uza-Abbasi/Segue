@@ -124,4 +124,4 @@ Settings in the panel: shortest and longest transition, vary each transition, eq
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Released under the MIT License. See [LICENSE](LICENSE) for details.
