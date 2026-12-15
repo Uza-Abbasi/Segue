@@ -4,7 +4,7 @@ A macOS menu bar app that makes skipping a song in Apple Music sound like a DJ t
 
 Press a shortcut and, instead of cutting the song off, Segue fades it out while sweeping the equalizer, skips, and fades the next song in through the same filter, opening it back up as the volume rises. Each skip uses a different combination of fade and filter, so no two sound the same. Afterwards your volume and equalizer go back to how you left them.
 
-This is a personal proof of concept. It is a rough beta.
+This is a personal proof of concept.
 
 https://github.com/user-attachments/assets/7c53c930-6aad-4c63-a838-a0ffa5660bc8
 
