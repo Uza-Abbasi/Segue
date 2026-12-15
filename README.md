@@ -6,6 +6,8 @@ Press a shortcut and, instead of cutting the song off, Segue fades it out while 
 
 This is a personal proof of concept. It is a rough beta.
 
+https://github.com/user-attachments/assets/7c53c930-6aad-4c63-a838-a0ffa5660bc8
+
 ![Segue's menu bar panel](docs/panel.png)
 
 ## How it works
